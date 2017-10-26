@@ -25,9 +25,9 @@ Whereas in JavaScript, we have 2 types of variables:
 Example:
 
 ```javascript
-var globalVariable;
+var globalVariable; //or let globalVariable;
 
 function someMethod() {
-   var localVariable;
+   var localVariable; // or let localVariable;
 }
 ```
