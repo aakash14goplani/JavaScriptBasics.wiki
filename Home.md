@@ -1,5 +1,4 @@
 ### [Variables and Scope](js-variables-and-scope)
-### [Scope](js-scope)
 ### [Data Types](js-data-types)
 ### [Array](js-array)
 ### [Objects](js-objects)
