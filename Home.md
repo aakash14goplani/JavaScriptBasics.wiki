@@ -1,1 +1,6 @@
-Welcome to the JavaScriptBasics wiki!
+### [Variables](js-variables)
+### [Scope](js-scope)
+### [Data Types](js-data-types)
+### [Array](js-array)
+### [Objects](js-objects)
+### [Functions](js-functions)
