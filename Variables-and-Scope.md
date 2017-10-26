@@ -8,13 +8,27 @@ In Java, we have 3 types of variables:
 Example:
 
 ```java
-class VariableDemo {
-   double instanceVariable;
-   int static classVariable;
+public class VariableDemo {
+    double instanceVariable;
+    static int classVariable;
    
-   public void someMethod() {
-      String localVariable;
-   }
+    public void someMethod() {
+        String localVariable = "3";
+        System.out.println("localVariable: " + localVariable); // outputs 3
+    }
+    
+    public void someOtherMethod() {
+        System.out.println("localVariable: " + localVariable); // throws error as localVariable is local to function someMethod() and it cannot be accessed by someOtherMethod()
+        System.out.println("instanceVariable: " + instanceVariable); // outputs 0.0 accessible as instance variables are global in nature
+        System.out.println("classVariable: " + classVariable); // // outputs 0 accessible as class variables are global in nature
+    }
+    
+    public static void main(String[] args) {
+        VariableDemo referenceVariable = new VariableDemo();
+        referenceVariable.someMethod();
+        System.out.println("someOtherMethod: ");
+        referenceVariable.someOtherMethod();
+    }
 }
 ```
 
@@ -31,3 +45,4 @@ function someMethod() {
    var localVariable; // or let localVariable;
 }
 ```
+
