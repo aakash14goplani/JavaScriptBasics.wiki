@@ -1,0 +1,1 @@
+In this article we will talk about difference between the variables and the scope of variables in JavaScript and Java
