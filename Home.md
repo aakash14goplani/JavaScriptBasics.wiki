@@ -1,4 +1,5 @@
-### [Variables](Variables)
+### [Variables](Variables)   
+### [Scope](Scope)
 
 ### [Variables and Scope](Variables-and-Scope)
 ### [Data Types](Data-Types)
